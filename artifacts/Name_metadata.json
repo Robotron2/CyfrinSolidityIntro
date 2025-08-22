@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.26+commit.8a97fa7a"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/AddFiveToStorage.sol": "Name"
+		},
+		"evmVersion": "cancun",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/AddFiveToStorage.sol": {
+			"keccak256": "0x14285686527add9ae42f69db74fcde1f3cec8ca1c8ffadd74a37f41711be2eea",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://317d1691f160dfd9b7aeace99c6f5108745d2718a442fdbd62ac5bedb87f28f6",
+				"dweb:/ipfs/QmerdtWsf2AnUv4hkvcTuaSACN6aurDi5W9Yyw22DYXzf1"
+			]
+		}
+	},
+	"version": 1
+}

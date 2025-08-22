@@ -1,0 +1,141 @@
+{
+	"compiler": {
+		"version": "0.8.26+commit.8a97fa7a"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_name",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_favoriteNumber",
+						"type": "uint256"
+					}
+				],
+				"name": "addPeople",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"name": "nameToFavoriteNumber",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"name": "people",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "favoriteNumber",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "name",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "retrieve",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_numberToBeModified",
+						"type": "uint256"
+					}
+				],
+				"name": "store",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/AddFiveToStorage.sol": "AddFiveToStorage"
+		},
+		"evmVersion": "cancun",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/AddFiveToStorage.sol": {
+			"keccak256": "0x345fa6f653194e786fd1400d6a2dd6a1952595d74762b3ae8b440b04dc0b60ba",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://619c79777e63fb55ef85aa15db4feb6671194a5900505165b00c9fa2d609f782",
+				"dweb:/ipfs/QmZRGgKmhxvx9QLcnn4dGYqoH218m9gTudGYex9dCb3udK"
+			]
+		},
+		"contracts/SimpleStorage.sol": {
+			"keccak256": "0x7e75fa5a5461a9d2b444729d0b5f9ee889baac484678bbfda3e12a1cc70fe32c",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://96292d556992f3f7ad90fd539624208c38e2159c552326307fb8a1fcaecaa713",
+				"dweb:/ipfs/QmWpGqNTq5xiCdmquDuYyAjA5g2hKPS1gnxJJhBHAtAG3V"
+			]
+		}
+	},
+	"version": 1
+}
